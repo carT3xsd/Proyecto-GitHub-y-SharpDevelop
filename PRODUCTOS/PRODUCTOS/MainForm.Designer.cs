@@ -77,7 +77,7 @@ namespace PRODUCTOS
 			// 
 			// btnIngresar
 			// 
-			this.btnIngresar.Location = new System.Drawing.Point(133, 148);
+			this.btnIngresar.Location = new System.Drawing.Point(128, 181);
 			this.btnIngresar.Name = "btnIngresar";
 			this.btnIngresar.Size = new System.Drawing.Size(155, 52);
 			this.btnIngresar.TabIndex = 4;
@@ -89,6 +89,7 @@ namespace PRODUCTOS
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.ActiveCaption;
 			this.ClientSize = new System.Drawing.Size(452, 296);
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.txtContraseña);
