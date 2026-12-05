@@ -41,6 +41,7 @@ namespace PRODUCTOS
 			this.txtUsuario = new System.Windows.Forms.TextBox();
 			this.txtContraseña = new System.Windows.Forms.TextBox();
 			this.btnIngresar = new System.Windows.Forms.Button();
+			this.label3 = new System.Windows.Forms.Label();
 			this.SuspendLayout();
 			// 
 			// label1
@@ -85,21 +86,34 @@ namespace PRODUCTOS
 			this.btnIngresar.UseVisualStyleBackColor = true;
 			this.btnIngresar.Click += new System.EventHandler(this.BtnIngresarClick);
 			// 
+			// label3
+			// 
+			this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Underline, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.Location = new System.Drawing.Point(33, 246);
+			this.label3.Name = "label3";
+			this.label3.Size = new System.Drawing.Size(364, 23);
+			this.label3.TabIndex = 5;
+			this.label3.Text = "El usuario y contraseña son: Admin / 1234";
+			this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
 			this.ClientSize = new System.Drawing.Size(452, 296);
+			this.Controls.Add(this.label3);
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.txtUsuario);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
 			this.Name = "MainForm";
-			this.Text = "Login";
+			this.Text = "Login - Productos";
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Button btnIngresar;
 		private System.Windows.Forms.TextBox txtContraseña;
 		private System.Windows.Forms.TextBox txtUsuario;

@@ -31,8 +31,7 @@ namespace PRODUCTOS
 		
 		void ProductosToolStripMenuItemClick(object sender, EventArgs e)
 		{
-			Form2 segundoFormulario = new Form2();
-			segundoFormulario.Show();
+			
 		}
 		
 		void EliminarToolStripMenuItemClick(object sender, EventArgs e)
@@ -50,6 +49,12 @@ namespace PRODUCTOS
 		void SalirToolStripMenuItemClick(object sender, EventArgs e)
 		{
 			Application.Exit();
+		}
+		
+		void IrAProductosToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			Form2 segundoFormulario = new Form2();
+			segundoFormulario.Show();
 		}
 	}
 }

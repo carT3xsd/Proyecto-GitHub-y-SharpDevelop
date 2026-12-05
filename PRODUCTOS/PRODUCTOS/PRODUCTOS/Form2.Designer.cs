@@ -37,14 +37,19 @@ namespace PRODUCTOS
 		private void InitializeComponent()
 		{
 			this.dataGridView1 = new System.Windows.Forms.DataGridView();
-			this.comboBox1 = new System.Windows.Forms.ComboBox();
-			this.button1 = new System.Windows.Forms.Button();
-			this.button2 = new System.Windows.Forms.Button();
-			this.button3 = new System.Windows.Forms.Button();
 			this.producto = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.cantidad = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.comboBox1 = new System.Windows.Forms.ComboBox();
+			this.btnAgregarProducto = new System.Windows.Forms.Button();
+			this.btnEliminarProducto = new System.Windows.Forms.Button();
+			this.btnEliminarPedido = new System.Windows.Forms.Button();
+			this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+			this.menuToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.volverToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+			this.menuStrip1.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// dataGridView1
@@ -54,15 +59,31 @@ namespace PRODUCTOS
 									this.producto,
 									this.cantidad,
 									this.precio});
-			this.dataGridView1.Location = new System.Drawing.Point(13, 61);
+			this.dataGridView1.Location = new System.Drawing.Point(36, 127);
+			this.dataGridView1.Margin = new System.Windows.Forms.Padding(4);
 			this.dataGridView1.Name = "dataGridView1";
-			this.dataGridView1.Size = new System.Drawing.Size(327, 183);
+			this.dataGridView1.Size = new System.Drawing.Size(436, 225);
 			this.dataGridView1.TabIndex = 0;
+			// 
+			// producto
+			// 
+			this.producto.HeaderText = "Producto";
+			this.producto.Name = "producto";
+			// 
+			// cantidad
+			// 
+			this.cantidad.HeaderText = "Cantidad";
+			this.cantidad.Name = "cantidad";
+			// 
+			// precio
+			// 
+			this.precio.HeaderText = "Precio";
+			this.precio.Name = "precio";
 			// 
 			// comboBox1
 			// 
 			this.comboBox1.FormattingEnabled = true;
-			this.comboBox1.ItemHeight = 13;
+			this.comboBox1.ItemHeight = 16;
 			this.comboBox1.Items.AddRange(new object[] {
 									"Jabón corporal",
 									"Gel de baño",
@@ -79,78 +100,113 @@ namespace PRODUCTOS
 									"Protector solar",
 									"Bálsamo labial",
 									"Papel higiénico"});
-			this.comboBox1.Location = new System.Drawing.Point(13, 20);
+			this.comboBox1.Location = new System.Drawing.Point(36, 75);
+			this.comboBox1.Margin = new System.Windows.Forms.Padding(4);
 			this.comboBox1.Name = "comboBox1";
-			this.comboBox1.Size = new System.Drawing.Size(326, 21);
+			this.comboBox1.Size = new System.Drawing.Size(433, 24);
 			this.comboBox1.TabIndex = 1;
 			this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.ComboBox1SelectedIndexChanged);
 			// 
-			// button1
+			// btnAgregarProducto
 			// 
-			this.button1.Location = new System.Drawing.Point(13, 267);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(93, 47);
-			this.button1.TabIndex = 2;
-			this.button1.Text = "A";
-			this.button1.UseVisualStyleBackColor = true;
-			this.button1.Click += new System.EventHandler(this.Button1Click);
+			this.btnAgregarProducto.Location = new System.Drawing.Point(36, 380);
+			this.btnAgregarProducto.Margin = new System.Windows.Forms.Padding(4);
+			this.btnAgregarProducto.Name = "btnAgregarProducto";
+			this.btnAgregarProducto.Size = new System.Drawing.Size(124, 58);
+			this.btnAgregarProducto.TabIndex = 2;
+			this.btnAgregarProducto.Text = "Agregar producto";
+			this.btnAgregarProducto.UseVisualStyleBackColor = true;
+			this.btnAgregarProducto.Click += new System.EventHandler(this.Button1Click);
 			// 
-			// button2
+			// btnEliminarProducto
 			// 
-			this.button2.Location = new System.Drawing.Point(128, 267);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(93, 47);
-			this.button2.TabIndex = 3;
-			this.button2.Text = "M";
-			this.button2.UseVisualStyleBackColor = true;
-			this.button2.Click += new System.EventHandler(this.Button2Click);
+			this.btnEliminarProducto.Location = new System.Drawing.Point(190, 380);
+			this.btnEliminarProducto.Margin = new System.Windows.Forms.Padding(4);
+			this.btnEliminarProducto.Name = "btnEliminarProducto";
+			this.btnEliminarProducto.Size = new System.Drawing.Size(124, 58);
+			this.btnEliminarProducto.TabIndex = 3;
+			this.btnEliminarProducto.Text = "Eliminar producto";
+			this.btnEliminarProducto.UseVisualStyleBackColor = true;
+			this.btnEliminarProducto.Click += new System.EventHandler(this.Button2Click);
 			// 
-			// button3
+			// btnEliminarPedido
 			// 
-			this.button3.Location = new System.Drawing.Point(247, 267);
-			this.button3.Name = "button3";
-			this.button3.Size = new System.Drawing.Size(93, 47);
-			this.button3.TabIndex = 4;
-			this.button3.Text = "E";
-			this.button3.UseVisualStyleBackColor = true;
-			this.button3.Click += new System.EventHandler(this.Button3Click);
+			this.btnEliminarPedido.Location = new System.Drawing.Point(348, 380);
+			this.btnEliminarPedido.Margin = new System.Windows.Forms.Padding(4);
+			this.btnEliminarPedido.Name = "btnEliminarPedido";
+			this.btnEliminarPedido.Size = new System.Drawing.Size(124, 58);
+			this.btnEliminarPedido.TabIndex = 4;
+			this.btnEliminarPedido.Text = "Eliminar pedido";
+			this.btnEliminarPedido.UseVisualStyleBackColor = true;
+			this.btnEliminarPedido.Click += new System.EventHandler(this.Button3Click);
 			// 
-			// producto
+			// menuStrip1
 			// 
-			this.producto.HeaderText = "producto";
-			this.producto.Name = "producto";
+			this.menuStrip1.BackColor = System.Drawing.SystemColors.ActiveCaption;
+			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+									this.menuToolStripMenuItem,
+									this.salirToolStripMenuItem});
+			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
+			this.menuStrip1.Name = "menuStrip1";
+			this.menuStrip1.Size = new System.Drawing.Size(499, 28);
+			this.menuStrip1.TabIndex = 5;
+			this.menuStrip1.Text = "menuStrip1";
 			// 
-			// cantidad
+			// menuToolStripMenuItem
 			// 
-			this.cantidad.HeaderText = "cantidad";
-			this.cantidad.Name = "cantidad";
+			this.menuToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+									this.volverToolStripMenuItem});
+			this.menuToolStripMenuItem.Name = "menuToolStripMenuItem";
+			this.menuToolStripMenuItem.Size = new System.Drawing.Size(58, 24);
+			this.menuToolStripMenuItem.Text = "Menu";
 			// 
-			// precio
+			// volverToolStripMenuItem
 			// 
-			this.precio.HeaderText = "precio";
-			this.precio.Name = "precio";
+			this.volverToolStripMenuItem.Name = "volverToolStripMenuItem";
+			this.volverToolStripMenuItem.Size = new System.Drawing.Size(152, 24);
+			this.volverToolStripMenuItem.Text = "Volver ";
+			this.volverToolStripMenuItem.Click += new System.EventHandler(this.VolverToolStripMenuItemClick);
+			// 
+			// salirToolStripMenuItem
+			// 
+			this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
+			this.salirToolStripMenuItem.Size = new System.Drawing.Size(50, 24);
+			this.salirToolStripMenuItem.Text = "Salir";
+			this.salirToolStripMenuItem.Click += new System.EventHandler(this.SalirToolStripMenuItemClick);
 			// 
 			// Form2
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(374, 336);
-			this.Controls.Add(this.button3);
-			this.Controls.Add(this.button2);
-			this.Controls.Add(this.button1);
+			this.BackColor = System.Drawing.SystemColors.GradientInactiveCaption;
+			this.ClientSize = new System.Drawing.Size(499, 462);
+			this.Controls.Add(this.btnEliminarPedido);
+			this.Controls.Add(this.btnEliminarProducto);
+			this.Controls.Add(this.btnAgregarProducto);
 			this.Controls.Add(this.comboBox1);
 			this.Controls.Add(this.dataGridView1);
+			this.Controls.Add(this.menuStrip1);
+			this.ForeColor = System.Drawing.SystemColors.ControlText;
+			this.MainMenuStrip = this.menuStrip1;
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form2";
-			this.Text = "Form2";
+			this.Text = "Menu seleccion de productos";
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+			this.menuStrip1.ResumeLayout(false);
+			this.menuStrip1.PerformLayout();
 			this.ResumeLayout(false);
+			this.PerformLayout();
 		}
+		private System.Windows.Forms.ToolStripMenuItem salirToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem volverToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem menuToolStripMenuItem;
+		private System.Windows.Forms.MenuStrip menuStrip1;
 		private System.Windows.Forms.DataGridViewTextBoxColumn precio;
 		private System.Windows.Forms.DataGridViewTextBoxColumn cantidad;
 		private System.Windows.Forms.DataGridViewTextBoxColumn producto;
-		private System.Windows.Forms.Button button3;
-		private System.Windows.Forms.Button button2;
-		private System.Windows.Forms.Button button1;
+		private System.Windows.Forms.Button btnEliminarPedido;
+		private System.Windows.Forms.Button btnEliminarProducto;
+		private System.Windows.Forms.Button btnAgregarProducto;
 		private System.Windows.Forms.ComboBox comboBox1;
 		private System.Windows.Forms.DataGridView dataGridView1;
 	}
